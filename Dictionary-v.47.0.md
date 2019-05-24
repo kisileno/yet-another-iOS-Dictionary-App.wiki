@@ -7,3 +7,8 @@ Stories:
 - Suggestions
 - View more definitions from a definition (each word, ideally, should be clickable)
 – Various dictionaries (UrbanDictionary, Oxford, Huyoxford, etc.)
+
+
+---
+**When ___, I want to ___, So I can ___**
+Job stories: https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
