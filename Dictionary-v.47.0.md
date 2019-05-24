@@ -10,5 +10,6 @@ Stories:
 
 
 ---
-**When ___, I want to ___, So I can ___**
+**When ___ , I want to ___ , So I can ___**
+
 Job stories: https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
