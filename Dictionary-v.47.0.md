@@ -12,7 +12,9 @@ Stories:
 - Check online dictionaries
 - Favourites?
 - Random word?
-**- IDIOMS, PHRASES? <-- that could be really-really cool!!!**
+- **IDIOMS, PHRASES? <-- that could be really-really cool!!!**
+
+@kisileno: the good question here, after outlining some of the stories is why this app is better then just using Safari?
 
 ---
 **When ___ , I want to ___ , So I can ___**
