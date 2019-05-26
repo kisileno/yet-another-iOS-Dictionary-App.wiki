@@ -12,6 +12,7 @@ Stories:
 - Check online dictionaries
 - Favourites?
 - Random word?
+- Dictation? (I know, that this can be achieved via keyboard with the dictation enabled)
 - **IDIOMS, PHRASES? <-- that could be really-really cool!!!**
 
 @kisileno: the good question here, after outlining some of the stories is why this app is better then just using Safari?
