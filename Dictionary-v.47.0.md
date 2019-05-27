@@ -77,10 +77,10 @@ Covered by:
 
 ## Features derived from stories
 - F011 - User can type a word to find  
-Based on:  
+Based on: S010 
 
 - F012 - User can type a phrase/idiom to find  
-Based on: 
+Based on: S011  
 
 - F020 - User can select a definition to preview among a few suggested  
 Based on:  
@@ -95,7 +95,7 @@ Based on:
 Based on:  
 
 - F050 - User can see suggested words from autocomplete  
-Based on:  
+Based on: S020  
 
 - F060 - User can use/paste a word from a clipboard  
 Based on:  
@@ -104,7 +104,7 @@ Based on:
 Based on:  
 
 - F080 – Outside of the app - User can select a word anywhere and by 'Share -> Dictionary' get a definition a word word.  
-Based on:  ?
+Based on: S050  
 
 
 ## Supported dictionaries
