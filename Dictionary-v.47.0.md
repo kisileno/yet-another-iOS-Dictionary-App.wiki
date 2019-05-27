@@ -57,9 +57,9 @@ Covered by:
 
 
 #### S050  
-When **I've encountered a word somewhere in text**,  
+When **I've encountered a word somewhere in a text**,  
 I want to **get a (detailed) explanation/definition about it**,   
-so I can **see/know/? what it means without re-typing it**  
+so I can **see/know/? what it means without re-typing it in Dictionary**  
 
 Covered by:
 
@@ -69,7 +69,7 @@ Covered by:
 
 When **I've a random (web) article in Dictionary**,  
 I want to **click on any word/phrase**,  
-so I can **see/know/? what it means with no effort of switching between other apps and the dict app**  
+so I can **see/know/? what it means with no effort of switching between other apps and Dictionary**  
 
 Covered by:
 
