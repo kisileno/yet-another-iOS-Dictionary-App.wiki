@@ -16,7 +16,7 @@ Stories:
 - **IDIOMS, PHRASES? <-- that could be really-really cool!!!**
 
 @kisileno: the good question here, after outlining some of the stories is why this app is better then just using Safari?
-- The app will work in offline mode which leads to less lag and more consistency.
+- The app will work in offline mode which leads to less lags and more consistency.
 - The app keeps track of searched items.
 
 ---
