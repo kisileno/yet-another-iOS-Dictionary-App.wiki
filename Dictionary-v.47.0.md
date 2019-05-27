@@ -64,12 +64,10 @@ so I can **see/know/? what it means without re-typing it in Dictionary**
 Covered by: F080 + (F011, F012)
 
 
-#### S051  
-**@kisileno: Explain this one**  
-
-When **I've a random (web) article in Dictionary**,  
+#### S9000  
+When **I've opened a web page in the Dictionary app**, like in a reader mode,  
 I want to **click on any word/phrase**,  
-so I can **see/know/? what it means with no effort of switching between other apps and Dictionary**  
+so I can **see/know/? what it means directly in the Dictionary app with no effort of switching between other apps and Dictionary**  
 
 Covered by:
 
