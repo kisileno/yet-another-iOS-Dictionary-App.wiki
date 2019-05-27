@@ -2,7 +2,7 @@
 
 #### S010  
 When **I don't know a particular WORD**,   
-I want to **get a (detailed) explanation/definition about it**,   
+I want to **get a (detailed) explanation/definition about it**,  
 so I can **see/know/? what it means**    
 
 Covered by:
@@ -57,15 +57,16 @@ Covered by:
 
 
 #### S050  
-When **I've encountered a word somewhere in a text**,  
-I want to **send this word to the app**,  
+When **I've encountered a word somewhere in text**,  
+I want to **get a (detailed) explanation/definition about it**,   
 so I can **see/know/? what it means without re-typing it**  
 
 Covered by:
 
 
 #### S051  
-When **I've opened a random (web) article in the app**,  
+**@kisileno: Explain this one**
+When **I've a random (web) article in Dictionary**,  
 I want to **click on any word/phrase**,  
 so I can **see/know/? what it means with no effort of switching between other apps and the dict app**  
 
