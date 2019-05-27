@@ -86,13 +86,13 @@ Based on: S011
 Based on: S030 
 
 - F030 - User can preview a definition  
-Based on: 
+Based on: S010, S011, S030, S031, S032, 
 
 - F031 - User can click on most of the words within a definition to jump to another definition  
-Based on:  
+Based on: S032   
 
 - F040 - User can see his past searches (history)  
-Based on:  
+Based on:  NO STORY YET
 
 - F050 - User can see suggested words from autocomplete  
 Based on: S020  
