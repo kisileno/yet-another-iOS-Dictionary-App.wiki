@@ -11,15 +11,20 @@ Covered by:
 - S030. When **I'm all set with a word I'm interested in**, I want to **get various definitions for it**, so I can **widen my knowledge even further**  
 Covered by:
 
-- S031. When **I'm not particularly happy with the results from dictionaries I have enabled**, I want to **opt in or out for new dictionaries**, so I can **adjust my result up to my needs and preferences**  
+- S031. When **I'm not particularly happy with the results from dictionaries I have enabled (by default)**, I want to **opt in or out for new dictionaries**, so I can **adjust my result up to my needs and preferences**  
+Covered by:
+
+- S032. When **I'm previewing a definition of a word or phrase and I don't know**, I want to **jump to another definition of a particular word right away**, so I can **effortlessly navigate thought the words without typing them over and over again**  
 Covered by:
 
 - S040. When **I've copied something to clipboard**, I want to **use the contents of clipboard**, so I can **see/know/? what it means**  
 Covered by:
 
 
-## Solution and features derived from stories
-- F011 - User can type a word to find
+## Features derived from stories
+- F011 - User can type a word to find  
+Based on:
+
 - F012 - User can type a phrase/idiom to find
 - F020 - User can select a definition to preview among a few suggested
 - F030 - User can preview a definition
@@ -43,7 +48,6 @@ Online:
 ---
 
 ## Ideas
-- History
 - View more definitions from a definition (each word, ideally, should be clickable)
 – Various dictionaries (UrbanDictionary, Oxford, Huyoxford, etc.)
 - Synonyms, antonyms, etc.
