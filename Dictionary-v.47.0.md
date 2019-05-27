@@ -1,38 +1,38 @@
 ## Stories
-• S010.  
+#### S010.  
 When **I don't know a particular WORD**,   
 I want to **get a (detailed) explanation/definition about it**,   
 so I can **see/know/? what it means**    
 
 Covered by:
 
-• S011.  
+#### S011.  
 When **I don't know a particular PHRASE/IDIOM**,  
 I want to **get a (detailed) explanation/definition about it**,  
 so I can **see/know/? what it means**  
 
 Covered by: 
 
-• S020. When **I don't know how to write a particular word**,  
+#### S020. When **I don't know how to write a particular word**,  
 I want to **see suggested words similar to what I'm typing**,  
 so I can **find a word I do need**  
 
 Covered by:
 
-• S030. When **I'm all set with a word I'm interested in**,  
+#### S030. When **I'm all set with a word I'm interested in**,  
 I want to **get various definitions for it**,  
 so I can **widen my knowledge even further**   
 
 Covered by:
 
-• S031.  
+#### S031.  
 When **I'm not particularly happy with the results from dictionaries I have enabled (by default)**,  
 I want to **opt in or out for new dictionaries**,  
 so I can **adjust my result up to my needs and preferences**   
 
 Covered by:
 
-• S032.  
+#### S032.  
 When **I'm previewing a definition of a word or phrase and I don't know**,  
 I want to **jump to another definition of a particular word right away**,  
 so I can **effortlessly navigate thought the words without typing them over and over again**   
