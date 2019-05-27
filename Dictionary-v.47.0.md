@@ -106,6 +106,7 @@ Based on: S031
 - F080 – Outside of the app - User can select a word anywhere and by 'Share -> Dictionary' get a definition a word word.  
 Based on: S050  
 
+---
 
 ## Supported dictionaries
 Offline:
