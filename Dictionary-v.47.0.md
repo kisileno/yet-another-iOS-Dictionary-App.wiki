@@ -33,7 +33,7 @@ Based on:
 - F012 - User can type a phrase/idiom to find  
 Based on: 
 
-- F020 - User can select a definition to preview among a few suggested
+- F020 - User can select a definition to preview among a few suggested  
 Based on:  
 
 - F030 - User can preview a definition  
