@@ -21,10 +21,18 @@
 - User can see his past searches (history)
 - User can see suggested words from autocomplete
 - User can use (paste) a word from a clipboard
-- 
+- User can choose which dictionaries to use
 
 
-- 
+## Supported dictionaries
+Offline:
+- Apple Embedded Dictionaries enabled within iOS
+
+Online:
+- Thesaurus
+- UrbanDictionary
+- Wikipedia
+- ...
 
 
 @kisileno: the good question here, after outlining some of the stories is why this app is better then just using Safari?
