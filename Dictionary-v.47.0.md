@@ -1,5 +1,10 @@
 ## Stories
-- S01. When **I don't know a particular word**, I want to **get a (detailed) explanation/definition about it**, so I can **see/know/? what it means**
+- S010. When **I don't know a particular WORD**, I want to **get a (detailed) explanation/definition about it**, so I can **see/know/? what it means**
+Covered by:
+
+- S011. When **I don't know a particular PHRASE/IDIOM**, I want to **get a (detailed) explanation/definition about it**, so I can **see/know/? what it means**
+Covered by: 
+
 - S02. When **I don't know how to write a particular word**, I want to **see suggested words similar to what I'm typing**, so I can **find a word I do need**
 - S03. When **I'm all set with a word I'm interested in**, I want to **get various definitions for it**, so I can **widen my knowledge even further**
 - S04. When **I've copied something to clipboard**, I want to **use the contents of clipboard**, so I can **see/know/? what it means**
@@ -13,7 +18,6 @@
 - Favourites?
 - Random word?
 - Dictation? (I know, that this can be achieved via keyboard with the dictation enabled)
-- **IDIOMS, PHRASES? <-- that could be really-really cool!!!**
 
 ## Solution and features derived from stories
 - F011 - User can type a word to find
