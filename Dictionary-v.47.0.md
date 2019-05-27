@@ -65,7 +65,8 @@ Covered by:
 
 
 #### S051  
-**@kisileno: Explain this one**
+**@kisileno: Explain this one**  
+
 When **I've a random (web) article in Dictionary**,  
 I want to **click on any word/phrase**,  
 so I can **see/know/? what it means with no effort of switching between other apps and the dict app**  
