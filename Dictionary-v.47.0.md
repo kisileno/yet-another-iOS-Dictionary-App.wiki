@@ -54,6 +54,9 @@ Based on:
 - F070 - User can choose which dictionaries to use from those which are supported  
 Based on:  
 
+- F080 – Outside of the app - User can select a word anywhere and by 'Share -> Dictionary' get a definition a word word. 
+Based on:  ?
+
 
 ## Supported dictionaries
 Offline:
