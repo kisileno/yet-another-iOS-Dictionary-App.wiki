@@ -5,7 +5,7 @@ When **I don't know a particular WORD**,
 I want to **get a (detailed) explanation/definition about it**,  
 so I can **see/know/? what it means**    
 
-Covered by:
+Covered by: F011 + F020 + F030 + F050
 
 
 #### S011  
@@ -13,7 +13,7 @@ When **I don't know a particular PHRASE/IDIOM**,
 I want to **get a (detailed) explanation/definition about it**,  
 so I can **see/know/? what it means**  
 
-Covered by: 
+Covered by: F012 + F020 + F030 + F050
 
 
 #### S020  
@@ -21,7 +21,7 @@ When **I don't know how to write a particular word**,
 I want to **see suggested words similar to what I'm typing**,  
 so I can **find a word I do need**  
 
-Covered by:
+Covered by: (F011, F012) + F050
 
 
 #### S030  
@@ -29,7 +29,7 @@ When **I'm all set with a word I'm interested in**,
 I want to **get various definitions for it**,  
 so I can **widen my knowledge even further**   
 
-Covered by:
+Covered by: F30 + F070
 
 
 #### S031  
@@ -37,7 +37,7 @@ When **I'm not particularly happy with the results from dictionaries I have enab
 I want to **opt in or out for new dictionaries**,  
 so I can **adjust my result up to my needs and preferences**   
 
-Covered by:
+Covered by: F70
 
 
 #### S032  
@@ -45,7 +45,7 @@ When **I'm previewing a definition of a word or phrase and I don't know**,
 I want to **jump to another definition of a particular word right away**,  
 so I can **effortlessly navigate thought the words without typing them over and over again**   
 
-Covered by:
+Covered by: F30 + F031
 
 
 #### S040  
@@ -53,7 +53,7 @@ When **I've copied something to clipboard**,
 I want to **use the contents of clipboard**,  
 so I can **see/know/? what it means**   
 
-Covered by:
+Covered by: (F011, F012) + F060
 
 
 #### S050  
@@ -61,7 +61,7 @@ When **I've encountered a word somewhere in a text**,
 I want to **get a (detailed) explanation/definition about it**,   
 so I can **see/know/? what it means without re-typing it in Dictionary**  
 
-Covered by:
+Covered by: F080 + (F011, F012)
 
 
 #### S051  
