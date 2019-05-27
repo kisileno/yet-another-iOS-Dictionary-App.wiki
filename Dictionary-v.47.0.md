@@ -6,6 +6,7 @@ Stories:
 - When **I'm all set with a word I'm interested in**, I want to **get various definitions for it**, so I can **widen my knowledge even further**
 
 - History
+- Paste from clipboard
 - View more definitions from a definition (each word, ideally, should be clickable)
 – Various dictionaries (UrbanDictionary, Oxford, Huyoxford, etc.)
 - Synonyms, antonyms
@@ -14,6 +15,19 @@ Stories:
 - Random word?
 - Dictation? (I know, that this can be achieved via keyboard with the dictation enabled)
 - **IDIOMS, PHRASES? <-- that could be really-really cool!!!**
+
+Solution and features derived from stories:
+- User can type a word to find
+- User can select a definition to preview among a few suggested
+- User can preview a definition
+- User can see his past searches (history)
+- User can see suggested words from autocomplete
+- User can use (paste) a word from a clipboard
+- 
+
+
+- 
+
 
 @kisileno: the good question here, after outlining some of the stories is why this app is better then just using Safari?
 - The app will work in offline mode which leads to less lags and more consistency.
