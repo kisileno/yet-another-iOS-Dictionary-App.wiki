@@ -20,6 +20,11 @@ Covered by:
 - S040. When **I've copied something to clipboard**, I want to **use the contents of clipboard**, so I can **see/know/? what it means**  
 Covered by:
 
+- S050. When **I've encountered** a word somewhere in a text, I want to **send this word to the app**, so I can **see/know/? what it means** without re-typing it.  
+Covered by:
+
+- S9000. When **I've opened a random (web) article in the app**, I want to **click on any word/phrase**, so I can **see/know/? what it means** with no effort of switching between other apps and the dict app.  
+Covered by:
 
 ## Features derived from stories
 - F011 - User can type a word to find  
