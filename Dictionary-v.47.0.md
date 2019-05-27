@@ -59,15 +59,15 @@ Covered by:
 #### S050  
 When **I've encountered a word somewhere in a text**,  
 I want to **send this word to the app**,  
-so I can **see/know/? what it means** without re-typing it.   
+so I can **see/know/? what it means without re-typing it**  
 
 Covered by:
 
 
-#### S060  
+#### S051  
 When **I've opened a random (web) article in the app**,  
 I want to **click on any word/phrase**,  
-so I can **see/know/? what it means** with no effort of switching between other apps and the dict app.  
+so I can **see/know/? what it means with no effort of switching between other apps and the dict app**  
 
 Covered by:
 
