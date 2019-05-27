@@ -1,6 +1,6 @@
-Welcome to the yet-another-iOS-Dictionary-App wiki!
+# Welcome to the yet-another-iOS-Dictionary-App wiki!
 
-Stories:  
+## Stories
 - When **I don't know a particular word**, I want to **get a (detailed) explanation/definition about it**, so I can **see/know/? what it means**
 - When **I don't know how to write a particular word**, I want to **see suggested words similar to what I'm typing**, so I can **find a word I do need**
 - When **I'm all set with a word I'm interested in**, I want to **get various definitions for it**, so I can **widen my knowledge even further**
@@ -16,7 +16,7 @@ Stories:
 - Dictation? (I know, that this can be achieved via keyboard with the dictation enabled)
 - **IDIOMS, PHRASES? <-- that could be really-really cool!!!**
 
-Solution and features derived from stories:
+## Solution and features derived from stories:
 - User can type a word to find
 - User can select a definition to preview among a few suggested
 - User can preview a definition
