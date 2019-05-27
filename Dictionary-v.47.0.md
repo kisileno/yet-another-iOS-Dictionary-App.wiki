@@ -28,7 +28,7 @@ Covered by:
 
 ## Features derived from stories
 - F011 - User can type a word to find  
-Based on:
+Based on:  
 
 - F012 - User can type a phrase/idiom to find  
 Based on: 
@@ -48,7 +48,7 @@ Based on:
 - F050 - User can see suggested words from autocomplete  
 Based on:  
 
-- F060 - User can use (paste) a word from a clipboard  
+- F060 - User can use/paste a word from a clipboard  
 Based on:  
 
 - F070 - User can choose which dictionaries to use from those which are supported  
