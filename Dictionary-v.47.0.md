@@ -5,13 +5,16 @@ Covered by:
 - S011. When **I don't know a particular PHRASE/IDIOM**, I want to **get a (detailed) explanation/definition about it**, so I can **see/know/? what it means**  
 Covered by: 
 
-- S02. When **I don't know how to write a particular word**, I want to **see suggested words similar to what I'm typing**, so I can **find a word I do need**  
+- S020. When **I don't know how to write a particular word**, I want to **see suggested words similar to what I'm typing**, so I can **find a word I do need**  
 Covered by:
 
-- S03. When **I'm all set with a word I'm interested in**, I want to **get various definitions for it**, so I can **widen my knowledge even further**  
+- S030. When **I'm all set with a word I'm interested in**, I want to **get various definitions for it**, so I can **widen my knowledge even further**  
 Covered by:
 
-- S04. When **I've copied something to clipboard**, I want to **use the contents of clipboard**, so I can **see/know/? what it means**  
+- S031. When **I'm not particularly happy with the results from dictionaries I have enabled**, I want to **opt in or out for new dictionaries**, so I can **adjust my result up to my needs and preferences**  
+Covered by:
+
+- S040. When **I've copied something to clipboard**, I want to **use the contents of clipboard**, so I can **see/know/? what it means**  
 Covered by:
 
 
@@ -23,7 +26,7 @@ Covered by:
 - F040 - User can see his past searches (history)
 - F050 - User can see suggested words from autocomplete
 - F060 - User can use (paste) a word from a clipboard
-- F070 - User can choose which dictionaries to use
+- F070 - User can choose which dictionaries to use from those which are supported
 
 
 ## Supported dictionaries
