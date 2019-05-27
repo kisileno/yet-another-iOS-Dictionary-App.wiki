@@ -83,7 +83,7 @@ Based on: S010
 Based on: S011  
 
 - F020 - User can select a definition to preview among a few suggested  
-Based on:  
+Based on: S030 
 
 - F030 - User can preview a definition  
 Based on: 
@@ -98,10 +98,10 @@ Based on:
 Based on: S020  
 
 - F060 - User can use/paste a word from a clipboard  
-Based on:  
+Based on: S040  
 
 - F070 - User can choose which dictionaries to use from those which are supported  
-Based on:  
+Based on: S031  
 
 - F080 – Outside of the app - User can select a word anywhere and by 'Share -> Dictionary' get a definition a word word.  
 Based on: S050  
