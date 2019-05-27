@@ -16,14 +16,16 @@ so I can **see/know/? what it means**
 Covered by: 
 
 
-#### S020. When **I don't know how to write a particular word**,  
+#### S020.  
+When **I don't know how to write a particular word**,  
 I want to **see suggested words similar to what I'm typing**,  
 so I can **find a word I do need**  
 
 Covered by:
 
 
-#### S030. When **I'm all set with a word I'm interested in**,  
+#### S030.  
+When **I'm all set with a word I'm interested in**,  
 I want to **get various definitions for it**,  
 so I can **widen my knowledge even further**   
 
