@@ -25,13 +25,29 @@ Covered by:
 - F011 - User can type a word to find  
 Based on:
 
-- F012 - User can type a phrase/idiom to find
+- F012 - User can type a phrase/idiom to find  
+Based on: 
+
 - F020 - User can select a definition to preview among a few suggested
-- F030 - User can preview a definition
-- F040 - User can see his past searches (history)
-- F050 - User can see suggested words from autocomplete
-- F060 - User can use (paste) a word from a clipboard
-- F070 - User can choose which dictionaries to use from those which are supported
+Based on:  
+
+- F030 - User can preview a definition  
+Based on: 
+
+- F031 - User can click on most of the words within a definition to jump to another definition  
+Based on:  
+
+- F040 - User can see his past searches (history)  
+Based on:  
+
+- F050 - User can see suggested words from autocomplete  
+Based on:  
+
+- F060 - User can use (paste) a word from a clipboard  
+Based on:  
+
+- F070 - User can choose which dictionaries to use from those which are supported  
+Based on:  
 
 
 ## Supported dictionaries
