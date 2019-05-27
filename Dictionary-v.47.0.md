@@ -48,14 +48,16 @@ so I can **effortlessly navigate thought the words without typing them over and 
 Covered by:
 
 
-#### S040. When **I've copied something to clipboard**,  
+#### S040.  
+When **I've copied something to clipboard**,  
 I want to **use the contents of clipboard**,  
 so I can **see/know/? what it means**   
 
 Covered by:
 
 
-#### S050. When **I've encountered a word somewhere in a text**,  
+#### S050.  
+When **I've encountered a word somewhere in a text**,  
 I want to **send this word to the app**,  
 so I can **see/know/? what it means** without re-typing it.   
 
