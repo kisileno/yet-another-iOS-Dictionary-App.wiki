@@ -1,10 +1,12 @@
 ## Stories
+
 #### S010.  
 When **I don't know a particular WORD**,   
 I want to **get a (detailed) explanation/definition about it**,   
 so I can **see/know/? what it means**    
 
 Covered by:
+
 
 #### S011.  
 When **I don't know a particular PHRASE/IDIOM**,  
@@ -13,17 +15,20 @@ so I can **see/know/? what it means**
 
 Covered by: 
 
+
 #### S020. When **I don't know how to write a particular word**,  
 I want to **see suggested words similar to what I'm typing**,  
 so I can **find a word I do need**  
 
 Covered by:
 
+
 #### S030. When **I'm all set with a word I'm interested in**,  
 I want to **get various definitions for it**,  
 so I can **widen my knowledge even further**   
 
 Covered by:
+
 
 #### S031.  
 When **I'm not particularly happy with the results from dictionaries I have enabled (by default)**,  
@@ -32,6 +37,7 @@ so I can **adjust my result up to my needs and preferences**
 
 Covered by:
 
+
 #### S032.  
 When **I'm previewing a definition of a word or phrase and I don't know**,  
 I want to **jump to another definition of a particular word right away**,  
@@ -39,19 +45,22 @@ so I can **effortlessly navigate thought the words without typing them over and 
 
 Covered by:
 
-• S040. When **I've copied something to clipboard**,  
+
+#### S040. When **I've copied something to clipboard**,  
 I want to **use the contents of clipboard**,  
 so I can **see/know/? what it means**   
 
 Covered by:
 
-• S050. When **I've encountered a word somewhere in a text**,  
+
+#### S050. When **I've encountered a word somewhere in a text**,  
 I want to **send this word to the app**,  
 so I can **see/know/? what it means** without re-typing it.   
 
 Covered by:
 
-• S060.  
+
+#### S060.  
 When **I've opened a random (web) article in the app**,  
 I want to **click on any word/phrase**,  
 so I can **see/know/? what it means** with no effort of switching between other apps and the dict app.  
