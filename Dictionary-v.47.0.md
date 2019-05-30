@@ -120,13 +120,9 @@ Online:
 ---
 
 ## Ideas
-- View more definitions from a definition (each word, ideally, should be clickable)
-– Various dictionaries (UrbanDictionary, Oxford, Huyoxford, etc.)
 - Synonyms, antonyms, etc.
 - Favourites
 - Random word
-- Dictation  
-_I know, that this can be achieved via keyboard with the dictation enabled_
 
 ---
 
